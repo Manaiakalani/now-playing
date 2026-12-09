@@ -1,15 +1,24 @@
-# Now Playing
+<div align="center">
+  <img src="public/favicon.svg" alt="Now Playing logo" width="96" />
+  <h1>Now Playing</h1>
+  <p>
+    <a href="https://github.com/Manaiakalani/now-playing/actions/workflows/ci.yml"><img src="https://github.com/Manaiakalani/now-playing/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+    <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+    <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-149ECA?style=flat&logo=react&logoColor=white" alt="React" /></a>
+    <a href="https://threejs.org/"><img src="https://img.shields.io/badge/Three.js-WebGL-000000?style=flat&logo=threedotjs&logoColor=white" alt="Three.js" /></a>
+    <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-e8a04a?style=flat" alt="License: MIT" /></a>
+  </p>
+  <p>
+    <a href="#features">Features</a> &middot;
+    <a href="#quick-start">Quick start</a> &middot;
+    <a href="#license">License</a>
+  </p>
+</div>
 
 **Windows Media Player visualizations in the browser.** Real-time Alchemy, Battery, Ambience, Bars and Waves, Spikes, Particle, Plenoptic, and Musical Colors: the classic WMP music visualizer catalog, rebuilt with React, Three.js, WebGL, and the Web Audio API.
 
 This is not a Windows Media Player chrome clone and not a MilkDrop / Butterchurn / projectM host. The canvas is the product.
-
-[![CI](https://github.com/Manaiakalani/now-playing/actions/workflows/ci.yml/badge.svg)](https://github.com/Manaiakalani/now-playing/actions/workflows/ci.yml)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-19-149ECA?style=flat&logo=react&logoColor=white)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/Three.js-WebGL-000000?style=flat&logo=threedotjs&logoColor=white)](https://threejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white)](https://vite.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-e8a04a?style=flat)](LICENSE)
 
 ## Features
 

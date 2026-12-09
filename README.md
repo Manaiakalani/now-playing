@@ -14,6 +14,7 @@
     <a href="#quick-start">Quick start</a> &middot;
     <a href="#license">License</a>
   </p>
+  <img src="docs/assets/hero.gif" alt="Now Playing screenshot" width="800" />
 </div>
 
 **Windows Media Player visualizations in the browser.** Real-time Alchemy, Battery, Ambience, Bars and Waves, Spikes, Particle, Plenoptic, and Musical Colors: the classic WMP music visualizer catalog, rebuilt with React, Three.js, WebGL, and the Web Audio API.

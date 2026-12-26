@@ -84,6 +84,10 @@ Vite 8, React 19, TypeScript, Three.js. The visualization loop is imperative: Re
 
 The original plan, GitHub landscape survey, wiki catalog, and later safety/aesthetic decisions live in [docs/ORIGIN.md](docs/ORIGIN.md).
 
+## Contributing
+
+Issues and pull requests are welcome. `npm run test && npm run lint` is the bar for a PR; new presets are data files under `src/vis/presets/`.
+
 ## License
 
 MIT. A tribute: original visualization **names** as homage. No Microsoft binaries, skins, or reverse-engineered ports.
